@@ -27,4 +27,5 @@ color: black;
 </style>""",unsafe_allow_html=True)
 
 st.markdown("<h1>Tools Menghitung Cepat Pias Persegi Panjang/<h1>",unsafe_allow_html=True)
-st.markdown("---") 
+st.markdown("---")
+fungsi= st.text_input("Fungsi f(x)",value="x**2")  
