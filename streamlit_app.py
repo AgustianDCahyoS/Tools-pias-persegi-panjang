@@ -5,5 +5,9 @@ st.markdown("""
 body{
 backgorund-color : #0f172a; 
 }
+.block-container {
+max-width: 600px;
+margin: auto;
+}
 )
 
