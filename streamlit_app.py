@@ -55,3 +55,11 @@ elif metode== "Kanan"
     hasil =np.sum(f(x[:1])*dx)
 else: Titik_Tengah= (x[:-1] + x[1:]) /2
     hasil =np.sum(f(Titik_Tengah) *dx)
+
+st.markdown(f"""
+<div class= "result-box">
+<h3>Hasil Perhitungan</h3>)
+<p><b>Metode:<b> {metode}<p>
+<p><b>Nilai integral (aproksimasi):</b> {hasil}</p>
+</div>""",unsafe_allow_html=True
+)
