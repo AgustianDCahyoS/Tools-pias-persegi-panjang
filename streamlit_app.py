@@ -9,5 +9,9 @@ backgorund-color : #0f172a;
 max-width: 600px;
 margin: auto;
 }
+h1 {
+text-align: center;
+color: white ;
+}
 )
 
