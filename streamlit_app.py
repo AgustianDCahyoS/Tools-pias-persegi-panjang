@@ -26,7 +26,7 @@ color: black;
 
 </style>""",unsafe_allow_html=True)
 
-st.markdown("<h1>Tools Menghitung Cepat Pias Persegi Panjang/<h1>",unsafe_allow_html=True)
+st.markdown("<h1>Tools Menghitung Cepat Pias Persegi Panjang</h1>",unsafe_allow_html=True)
 st.markdown("---")
 
 fungsi= st.text_input("Fungsi f(x)",value="x**2")
@@ -42,12 +42,13 @@ metode=st.radio(
     "Metode pias",["Kiri","Kanan","Titik Tengah"]
 )
 
+def f(x):
+    return eval (fungsi,{"x":x, "np":np})
+
 if st.button("Hitung Integral"):
     dx = (batas_atas - batas_bawah) /jumlah_pias
     x=np.linspace(batas_bawah, batas_atas, jumlah_pias +1)
 
-def f(x):
-    return eval (fungsi)
 
 if metode =="Kiri":
     hasil =np.sum(f(x[:-1])*dx)
