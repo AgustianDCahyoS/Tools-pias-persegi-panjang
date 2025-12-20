@@ -51,7 +51,7 @@ def f(x):
 
 if metode =="Kiri":
     hasil =np.sum(f(x[:-1])*dx)
-elif metode== "Kanan"
+elif metode== "Kanan":
     hasil =np.sum(f(x[:1])*dx)
 else: Titik_Tengah= (x[:-1] + x[1:]) /2
     hasil =np.sum(f(Titik_Tengah) *dx)
