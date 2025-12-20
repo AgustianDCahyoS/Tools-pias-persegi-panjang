@@ -16,5 +16,12 @@ color: white ;
 label,p{
 color: white !important;
 }
+.result-box {
+background-color :white;
+padding: 20 px;
+border-radius: 10 px;
+margin-top 20 px;
+color: black;
+}
 )
 
