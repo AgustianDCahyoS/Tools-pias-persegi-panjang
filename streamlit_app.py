@@ -51,4 +51,6 @@ def f(x)
 
 if metode =="Kiri":
     hasil =np.sum(f(x[:-1])*dx)
+elif metode== "Kanan"
+    hasil =np.sum(f(x[:1])*dx)
 
