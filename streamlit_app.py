@@ -24,5 +24,7 @@ margin-top 20 px;
 color: black;
 }
 
-</style>""",unsafe_allow_html=true)
+</style>""",unsafe_allow_html=True)
 
+st.markdown("<h1>Tools Menghitung Cepat Pias Persegi Panjang/<h1>",unsafe_allow_html=True)
+st.markdown("---") 
