@@ -49,3 +49,6 @@ if st.button("Hitung Integral"):
 def f(x)
     return eval (fungsi)
 
+if metode =="Kiri":
+    hasil =np.sum(f(x[:-1])*dx)
+
