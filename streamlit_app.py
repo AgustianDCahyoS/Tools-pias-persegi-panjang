@@ -43,7 +43,7 @@ metode=st.radio(
 )
 
 if st.button("Hitung Integral"):
-    dx= (batas_atas - batas bawah) /jumlah_pias
+    dx = (batas_atas - batas_bawah) /jumlah_pias
     x=np.linspace(batas_bawah, batas_atas, jumlah_pias +1)
 
 def f(x)
