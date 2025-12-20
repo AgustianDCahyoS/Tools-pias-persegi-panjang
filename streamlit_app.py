@@ -11,6 +11,9 @@ st.markdown("""
     padding-top: 1rem !important;
     padding-bottom: 0rem !important;
     margin: auto;
+div.stVerticalBlock {
+    gap: 0.5rem !important;
+}    
 }
 h1 {
     text-align: center;
