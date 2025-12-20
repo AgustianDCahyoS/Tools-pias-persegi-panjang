@@ -36,4 +36,9 @@ with a:
     batas_bawah= st.number_input ("Batas Bawah (a)",value =0.0)
 with b:
     batas_atas = st.number_input("Bata atas (b)", value=1.0)
-         
+jumlah_pias = st.number_input("Jumlah pias (n)", min_value=4)  
+
+metode=st.radio(
+    "Metode pias",["Kiri","Kanan","Titik Tengah"]
+)
+
