@@ -23,5 +23,6 @@ border-radius: 10 px;
 margin-top 20 px;
 color: black;
 }
-)
+
+</style>""",unsafe_allow_html=true)
 
