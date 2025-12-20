@@ -42,3 +42,7 @@ metode=st.radio(
     "Metode pias",["Kiri","Kanan","Titik Tengah"]
 )
 
+if st.button("Hitung Integral"):
+    dx= (batas_atas - batas bawah) /jumlah_pias
+    x=np.linpace(batas_bawah, batas_atas, jumlah_pias +1)
+
