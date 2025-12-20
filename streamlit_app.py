@@ -28,4 +28,12 @@ color: black;
 
 st.markdown("<h1>Tools Menghitung Cepat Pias Persegi Panjang/<h1>",unsafe_allow_html=True)
 st.markdown("---")
-fungsi= st.text_input("Fungsi f(x)",value="x**2")  
+
+fungsi= st.text_input("Fungsi f(x)",value="x**2")
+
+a, b= st.columns(2)
+with a:
+    batas_bawah= st.number_input ("Batas Bawah (a)",value =0.0)
+with b:
+    batas_atas = st.number_input("Bata atas (b)", value=1.0)
+         
