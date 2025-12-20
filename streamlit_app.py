@@ -13,5 +13,8 @@ h1 {
 text-align: center;
 color: white ;
 }
+label,p{
+color: white !important;
+}
 )
 
