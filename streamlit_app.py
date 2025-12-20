@@ -8,6 +8,8 @@ st.markdown("""
 }
 .block-container {
     max-width: 600px;
+    padding-top: 1rem !important;
+    padding-bottom: 0rem !important;
     margin: auto;
 }
 h1 {
